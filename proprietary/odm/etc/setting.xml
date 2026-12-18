@@ -1,0 +1,140 @@
+<setting>
+    <elements>
+        <listener name="ForegroundGroup" />
+        <listener name="HighFpsTopActivity" />
+        <listener name="Screen" />
+        <listener name="Call" />
+        <listener name="Camera" />
+        <listener name="PowerMode" />
+        <listener name="IEC" />
+        <listener name="SpecialCScenario" />
+        <listener name="Fps" />
+        <listener name="CapacityIncrease" />
+    </elements>
+
+    <scenarios>
+        <scenario id="0" defined="0 0 0 0 0 0 0 0 0 0" name="normal" />
+        <scenario id="1" defined="1 0 98 99 0 0 99 0 0 99" name="huanji" />
+        <scenario id="5" defined="0 0 0 98 0 0 99 0 0 99" name="phone" />
+        <scenario id="6" defined="4 0 98 99 0 0 99 0 0 99" name="noLimits" />
+        <scenario id="7" defined="5 0 98 99 0 99 99 0 0 99" name="class0" />
+        <scenario id="7" defined="15 0 98 99 0 99 99 0 0 99" name="class0" />
+        <scenario id="9" defined="9 0 98 99 0 0 99 0 0 99" name="arvr" />
+        <scenario id="10" defined="11 0 98 99 0 0 99 0 0 99" name="navigation" />
+        <scenario id="11" defined="13 0 98 99 0 99 99 0 0 99" name="video" />
+        <scenario id="12" defined="14 0 98 99 0 0 99 0 0 99" name="demo" />
+        <scenario id="14" defined="15 0 0 99 98 0 99 0 0 99" name="videochatOrCamera" />
+        <scenario id="15" defined="7 0 98 99 0 0 99 0 0 99" name="camera" />
+        <scenario id="15" defined="0 1 98 99 98 0 99 0 0 99" name="camera" />
+        <scenario id="16" defined="0 0 98 99 1 0 99 0 0 99" name="4K" />
+        <scenario id="17" defined="0 0 98 99 2 0 99 0 0 99" name="8K" />
+        <scenario id="18" defined="3 0 98 99 0 99 99 0 0 99" name="game" />
+        <scenario id="18" defined="10 0 98 99 0 99 99 0 0 99" name="game2" />
+        <scenario id="18" defined="16 0 98 99 0 99 99 0 0 99" name="optiGame" />
+        <scenario id="19" defined="12 0 98 99 0 99 99 0 0 99" name="yuanshen" />
+        <scenario id="25" defined="6 0 98 99 0 99 99 0 0 99" name="pubg" />
+        <scenario id="26" defined="13 2 98 99 0 99 99 0 1 99" name="highfps" />
+        <!-- performance -->
+        <scenario id="50" defined="0 0 0 0 0 98 0 0 0 99" name="per-normal" />
+        <scenario id="51" defined="1 0 98 99 0 98 99 0 0 99" name="per-huanji" />
+        <scenario id="55" defined="0 0 0 98 0 98 99 0 0 99" name="per-phone" />
+        <scenario id="56" defined="4 0 98 99 0 98 99 0 0 99" name="per-noLimits" />
+        <scenario id="57" defined="5 0 98 99 0 98 99 0 0 99" name="per-class0" />
+        <scenario id="57" defined="15 0 98 99 0 98 99 0 0 99" name="per-class0" />
+        <scenario id="59" defined="9 0 98 99 0 98 99 0 0 99" name="per-arvr" />
+        <scenario id="60" defined="11 0 98 99 0 98 99 0 0 99" name="per-navigation" />
+        <scenario id="61" defined="13 0 98 99 0 98 99 0 0 99" name="per-video" />
+        <scenario id="62" defined="14 0 98 99 0 98 99 0 0 99" name="per-demo" />
+        <scenario id="64" defined="15 0 0 99 98 98 99 0 0 99" name="per-videochatOrCamera" />
+        <scenario id="65" defined="7 0 98 99 0 98 99 0 0 99" name="per-camera" />
+        <scenario id="65" defined="0 1 98 99 98 98 99 0 0 99" name="per-camera" />
+        <scenario id="66" defined="0 0 98 99 1 98 99 0 0 99" name="per-4K" />
+        <scenario id="67" defined="0 0 98 99 2 98 99 0 0 99" name="per-8K" />
+        <scenario id="68" defined="3 0 98 99 0 98 99 0 0 99" name="per-game" />
+        <scenario id="68" defined="10 0 98 99 0 98 99 0 0 99" name="per-game2" />
+        <scenario id="68" defined="16 0 98 99 0 98 99 0 0 99" name="per-optiGame" />
+        <scenario id="69" defined="12 0 98 99 0 98 99 0 0 99" name="per-yuanshen" />
+        <scenario id="75" defined="6 0 98 99 0 98 99 0 0 99" name="per-pubg" />
+        <scenario id="76" defined="13 2 98 99 0 98 99 0 1 99" name="highfps" />
+
+        <!-- IEC test -->
+        <scenario id="500" defined="0 0 0 0 0 0 98 0 0 99" name="hp-normal" />
+        <scenario id="501" defined="3 0 98 99 0 0 98 0 0 99" name="hp-game" />
+        <scenario id="501" defined="6 0 98 99 0 0 98 0 0 99" name="hp-game" />
+        <scenario id="501" defined="10 0 98 99 0 0 98 0 0 99" name="hp-game" />
+        <scenario id="501" defined="16 0 98 99 0 0 98 0 0 99" name="hp-game" />
+        <scenario id="501" defined="12 0 98 99 0 0 98 0 0 99" name="hp-game" />
+        <!-- multi-scenario -->
+        <scenario id="700" defined="0 0 98 99 0 0 99 2 0 99" name="cgame" />
+        <scenario id="701" defined="5 0 98 99 0 0 99 1 0 99" name="cclassvideo" />
+
+        <!-- new charger -->
+        <scenario id="900" defined="0 0 0 0 0 0 0 0 0 98" name="normal-newcharger" />
+        <scenario id="901" defined="1 0 98 99 0 0 99 0 0 98" name="huanji-newcharger" />
+        <scenario id="905" defined="0 0 0 98 0 0 99 0 0 98" name="phone-newcharger" />
+        <scenario id="906" defined="4 0 98 99 0 0 99 0 0 98" name="nolimits-newcharger" />
+        <scenario id="907" defined="5 0 98 99 0 99 99 0 0 98" name="class0-newcharger" />
+        <scenario id="907" defined="15 0 98 99 0 99 99 0 0 98" name="class0-newcharger" />
+        <scenario id="909" defined="9 0 98 99 0 0 99 0 0 98" name="arvr-newcharger" />
+        <scenario id="910" defined="11 0 98 99 0 0 99 0 0 98" name="navigation-newcharger" />
+        <scenario id="911" defined="13 0 98 99 0 99 99 0 0 98" name="video-newcharger" />
+        <scenario id="912" defined="14 0 98 99 0 0 99 0 0 98" name="demo-newcharger" />
+        <scenario id="914" defined="15 0 0 99 98 0 99 0 0 98" name="videochat-newcharger" />
+        <scenario id="915" defined="7 0 98 99 0 0 99 0 0 98" name="camera-newcharger" />
+        <scenario id="915" defined="0 1 98 99 98 0 99 0 0 98" name="camera-newcharger" />
+        <scenario id="916" defined="0 0 98 99 1 0 99 0 0 98" name="4k-newcharger" />
+        <scenario id="917" defined="0 0 98 99 2 0 99 0 0 98" name="8k-newcharger" />
+        <scenario id="918" defined="3 0 98 99 0 99 99 0 0 98" name="game-newcharger" />
+        <scenario id="918" defined="10 0 98 99 0 99 99 0 0 98" name="game2-newcharger" />
+        <scenario id="918" defined="16 0 98 99 0 99 99 0 0 98" name="optiGame-newcharger" />
+        <scenario id="919" defined="12 0 98 99 0 99 99 0 0 98" name="yuanshen-newcharger" />
+        <scenario id="925" defined="6 0 98 99 0 99 99 0 0 98" name="pubg-newcharger" />
+        <scenario id="926" defined="13 2 98 99 0 99 99 0 1 98" name="highfps-newcharger" />
+
+        <scenario id="950" defined="0 0 0 0 0 98 0 0 0 98" name="per-normal-newcharger" />
+        <scenario id="951" defined="1 0 98 99 0 98 99 0 0 98" name="per-huanji-newcharger" />
+        <scenario id="955" defined="0 0 0 98 0 98 99 0 0 98" name="per-phone-newcharger" />
+        <scenario id="956" defined="4 0 98 99 0 98 99 0 0 98" name="per-nolimits-newcharger" />
+        <scenario id="957" defined="5 0 98 99 0 98 99 0 0 98" name="per-class0-newcharger" />
+        <scenario id="957" defined="15 0 98 99 0 98 99 0 0 98" name="per-class0-newcharger" />
+        <scenario id="959" defined="9 0 98 99 0 98 99 0 0 98" name="per-arvr-newcharger" />
+        <scenario id="960" defined="11 0 98 99 0 98 99 0 0 98" name="per-navigation-newcharger" />
+        <scenario id="961" defined="13 0 98 99 0 98 99 0 0 98" name="per-video-newcharger" />
+        <scenario id="962" defined="14 0 98 99 0 98 99 0 0 98" name="per-demo-newcharger" />
+        <scenario id="964" defined="15 0 0 99 98 98 99 0 0 98" name="per-videochat-newcharger" />
+        <scenario id="965" defined="7 0 98 99 0 98 99 0 0 98" name="per-camera-newcharger" />
+        <scenario id="965" defined="0 1 98 99 98 98 99 0 0 98" name="per-camera-newcharger" />
+        <scenario id="966" defined="0 0 98 99 1 98 99 0 0 98" name="per-4k-newcharger" />
+        <scenario id="967" defined="0 0 98 99 2 98 99 0 0 98" name="per-8k-newcharger" />
+        <scenario id="968" defined="3 0 98 99 0 98 99 0 0 98" name="per-game-newcharger" />
+        <scenario id="968" defined="10 0 98 99 0 98 99 0 0 98" name="per-game2-newcharger" />
+        <scenario id="968" defined="16 0 98 99 0 98 99 0 0 98" name="per-optiGame-newcharger" />
+        <scenario id="969" defined="12 0 98 99 0 98 99 0 0 98" name="per-yuanshen-newcharger" />
+        <scenario id="975" defined="6 0 98 99 0 98 99 0 0 98" name="per-pubg-newcharger" />
+        <scenario id="976" defined="13 2 98 99 0 98 99 0 1 98" name="highfps-newcharger" />
+
+        <scenario id="1601" defined="0 0 0 0 0 0 98 0 0 98" name="hp-normal-newcharger" />
+        <scenario id="1602" defined="3 0 98 99 0 0 98 0 0 98" name="hp-game-newcharger" />
+        <scenario id="1602" defined="6 0 98 99 0 0 98 0 0 98" name="hp-game-newcharger" />
+        <scenario id="1602" defined="10 0 98 99 0 0 98 0 0 98" name="hp-game-newcharger" />
+        <scenario id="1602" defined="16 0 98 99 0 0 98 0 0 98" name="hp-game-newcharger" />
+        <scenario id="1602" defined="12 0 98 99 0 0 98 0 0 98" name="hp-game-newcharger" />
+
+        <scenario id="1603" defined="0 0 98 99 0 0 99 2 0 98" name="cgame-newcharger" />
+        <scenario id="1604" defined="5 0 98 99 0 0 99 1 0 98" name="cclassvideo-newcharger" />
+    </scenarios>
+
+    <processors>
+        <processor name="Switch">
+            <group name="need_map" content="14 18 19 25 51 55 56 59 60 62 64 65 66 67 68 69 75" />
+            <group name="game" content="18 68" />
+            <group name="yuanshen" content="19 69" />
+            <group name="performance_boost_game" content="25 75" />
+            <group name="camera" content="14 64" />
+            <group name="unperfromance" content="51 55 56 59 60 62 65 66 67" />
+        </processor>
+        <processor name="Game">
+            <group name="tgame" content="18 19 68 69 25 75 918 919 968 969 925 975" />
+        </processor>
+    </processors>
+</setting>
